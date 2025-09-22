@@ -1,0 +1,1 @@
+export default function Home(){return <h1>Bay Area Custom Health Solutions</h1>}
